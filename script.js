@@ -37,8 +37,8 @@ if (containerMovies)
     const card = document.createElement("div");
     card.className = "movie-card";
     card.innerHTML = `
-      <img src="${movie.image}" alt="${movie.title}" />
-      <h2>${movie.title}</h2>
+      <img src="${movie.image}" alt="${movie.name}" />
+      <h2>${movie.name}</h2>
       <p>${movie.description}</p>
     `;
     containerMovies.appendChild(card);
