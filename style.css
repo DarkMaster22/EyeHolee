@@ -39,6 +39,7 @@ header {
   color: #fff;
   font-weight: 500;
   transition: color 0.3s;
+  font-size: 21px;
 }
 
 .nav-links li a:hover {
@@ -49,8 +50,8 @@ h1 {
   margin: 0;
 }
 h3 {
-  margin: 0;
-  color: red;
+    margin: 0;
+    color: red;
 }
 
 #movie-container {
@@ -136,4 +137,163 @@ footer {
     transform: scale(1.1);
     opacity: 1;
   }
+}
+
+
+
+/* Movie Details Page */
+
+#movie-details {
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+.movie-details {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    color: white;
+}
+
+/* Movie Information */
+
+.movie-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.movie-info img {
+    width: 250px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.movie-info-content {
+    flex: 1;
+}
+
+.movie-info-content h1 {
+    font-size: 36px;
+    margin: 0 0 15px;
+}
+
+.movie-info-content p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #ccc;
+}
+
+/* Movie Trailer */
+
+.movie-trailer {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.movie-trailer h2 {
+    margin-bottom: 15px;
+}
+
+.movie-trailer iframe {
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 12px;
+}
+
+/* Back Button */
+
+.back-button {
+    display: inline-block;
+    width: fit-content;
+    padding: 12px 25px;
+    background: #d71920;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    background: #a80f15;
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+    .movie-info {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .movie-info img {
+        width: 200px;
+        height: 280px;
+    }
+
+    .movie-info-content h1 {
+        font-size: 28px;
+    }
+}
+
+
+
+.actor-card {
+    width: 160px;
+    background: #1f1f1f;
+    border: 1px solid #333;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.actor-card:hover {
+    transform: translateY(-6px);
+    border-color: #ff3d00;
+}
+
+.actor-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.actor-card h3 {
+    padding: 12px 5px;
+    font-size: 15px;
+    color: white;
+    text-align: center;
+}
+
+.actors-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(145px, 160px));
+    gap: 20px;
+}
+
+.movie-filters
+{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.movie-filters button
+{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background: #252525;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.movie-filters button:hover
+{
+    background: #e50914;
 }
